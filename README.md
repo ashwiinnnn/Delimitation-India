@@ -3,7 +3,7 @@ Static site: HTML, CSS, vanilla JS. No build step, no API keys.
 ## Run / deploy
 Open `index.html`, or push the folder to GitHub and enable Pages (Settings > Pages > main, root).
 ## Update without code
-1. Make a Google Sheet with tabs LIVE_UPDATES, FLOOR, PARTIES, RIBBON (headers in `sheets-templates/`).
+1. Make a Google Sheet with tabs LIVE_UPDATES, FLOOR, VOICES, PARTIES, RIBBON (headers in `sheets-templates/`).
 2. File > Share > Publish to web > pick the tab > CSV. Paste each URL into `config.js`.
 3. RIBBON status values: Done, Failed, Planned, Open, Not scheduled. Mark Done only when a source confirms it. Today's steps show "in play" automatically by IST date.
 4. PARTIES stance values: For, Against, Out, Not confirmed.
@@ -13,5 +13,5 @@ Open `index.html`, or push the folder to GitHub and enable Pages (Settings > Pag
 - Source labels: OFFICIAL DOCUMENT, REPORTED, EDITORIAL ANALYSIS.
 
 ## Live tab
-The Live tab shows a floor board (FLOOR sheet), a countdown to the reported vote time, and timestamped commentary (LIVE_UPDATES, datetime as `YYYY-MM-DD HH:MM` in IST; category: Floor / Politics / Numbers / Schedule). With sheet URLs set it refreshes every 30 seconds.
+The Live tab shows a floor board (FLOOR sheet), a countdown to the reported vote time, and a timestamped floor log, and "Who said what" cards (VOICES sheet: datetime, name, role, side For/Against/Mixed, gist, where, source, link; paraphrase, keep quotes short) (LIVE_UPDATES, datetime as `YYYY-MM-DD HH:MM` in IST; category: Floor / Politics / Numbers / Schedule). With sheet URLs set it refreshes every 30 seconds.
 Sansad TV embed: official streams may refuse framing. If you have a verified embeddable URL, set `EMBED_URL` in `config.js`; otherwise the tab links to sansadtv.nic.in.
