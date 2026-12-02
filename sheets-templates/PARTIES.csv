@@ -1,2 +1,18 @@
 house,party,seats,stance,status,alliance,note
-Lok Sabha,Example Party,10,Not confirmed,SAMPLE,Mixed,Why we think so
+Lok Sabha,INC,98,Against,REPORTED,INDIA,Voted against. MP Prashant Padole was injured in an accident and could not reach Delhi [38]
+Lok Sabha,SP,37,Against,REPORTED,INDIA,Opposed. Akhilesh Yadav says one SP MP was detained in Ghaziabad [38]
+Lok Sabha,AITC,7,Against,REPORTED,INDIA,"Mamata Banerjee faction. Three absent; Kirti Azad (counted under cross-voters) voted For [38,46]"
+Lok Sabha,NCPI,20,For,REPORTED,NDA,"Nationalist Citizens Party of India, the breakaway TMC group, backed the bill [38,39]"
+Lok Sabha,NCP(SP),8,For,REPORTED,INDIA,"Backed the bill after the uniform 50% rise [38,39]"
+Lok Sabha,DMK,22,For,REPORTED,Unaligned,"Backed it after the 50% uniform rise and the freeze on 1971 shares [38,39]"
+Lok Sabha,Others,27,Not confirmed,REPORTED,Mixed,"Includes RJD, JMM, AAP and others. Reported opposing before the vote [32]; not all confirmed"
+Lok Sabha,Cross-voters,8,For,REPORTED,Mixed,"ThePrint counts about 8 Yes votes beyond the 355 aligned ones. Identities mostly unreported; Chandrashekhar Azad denies being one. Carved from other groups by our arithmetic [38,43,46]"
+Lok Sabha,Independents,7,Not confirmed,REPORTED,Mixed,Not confirmed
+Lok Sabha,YSRCP,4,For,REPORTED,Unaligned,Believed to have voted for [38]
+Lok Sabha,SHS,13,For,REPORTED,NDA,NDA ally; includes six former Shiv Sena (UBT) MPs [39]
+Lok Sabha,JD(U),12,For,REPORTED,NDA,"NDA ally, within the NDA's 301 [38]"
+Lok Sabha,LJP(RV),5,For,REPORTED,NDA,"NDA ally, within the NDA's 301 [38]"
+Lok Sabha,TDP,16,For,REPORTED,NDA,NDA ally; Nara Lokesh thanked MPs after the vote [38]
+Lok Sabha,BJP,240,For,REPORTED,NDA,Government bill. Down one after MP Abhijit Gangopadhyay died on 1 Dec [37]
+Lok Sabha,NDA others,15,For,REPORTED,NDA,Smaller NDA allies. 15 is our arithmetic: ThePrint's NDA 301 minus the parties listed [38]
+Lok Sabha,Vacant,4,V,REPORTED,Vacant,"Srinagar, Shillong, Basirhat and the seat of the late Abhijit Gangopadhyay"
